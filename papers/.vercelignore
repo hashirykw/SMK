@@ -1,0 +1,2 @@
+# Files project: upload everything in papers/ (keeps the repo-root .vercelignore from applying here)
+vercel.json
